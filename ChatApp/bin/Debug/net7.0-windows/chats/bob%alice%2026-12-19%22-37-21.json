@@ -1,0 +1,16 @@
+[
+  {
+    "nameSelf": "Bob",
+    "nameOther": "Alice",
+    "date": "2026-12-19 22:37:28",
+    "message": "Chatt tv\u00E5",
+    "isSender": false
+  },
+  {
+    "nameSelf": "Bob",
+    "nameOther": "Alice",
+    "date": "2026-12-19 22:37:33",
+    "message": "Okej d\u00E5",
+    "isSender": true
+  }
+]

@@ -1,0 +1,74 @@
+﻿<Window x:Class="ChatApp.View.HistoryWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="History" Height="450" Width="800">
+
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <ScrollViewer Grid.Column="0"
+                      VerticalScrollBarVisibility="Auto"
+                      Margin="0,0,10,0">
+
+            <ItemsControl ItemsSource="{Binding HistoryChatMessages}">
+
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <StackPanel Orientation="Vertical"/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock TextWrapping="Wrap" Margin="5">
+                            <Run Text="["/>
+                            <Run Text="{Binding date}"/>
+                            <Run Text="] "/>
+                            
+                            <Run>
+                                <Run.Style>
+                                    <Style TargetType="Run">
+                                        <Setter Property="Text" Value="{Binding nameOther}"/>
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding isSender}" Value="True">
+                                                <Setter Property="Text" Value="{Binding nameSelf}"/>
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </Run.Style>
+                            </Run>
+
+                            <Run Text=" : "/>
+                            <Run Text="{Binding message}"/>
+                        </TextBlock>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+
+            </ItemsControl>
+        </ScrollViewer>
+
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0"
+                       Text="Show chats with"
+                       Margin="0,0,0,5"/>
+
+            <TextBox Grid.Row="1"
+                     Text="{Binding HistoryName, UpdateSourceTrigger=PropertyChanged}"
+                     Margin="0,0,0,10"/>
+
+            <ListBox Grid.Row="2"
+                     ItemsSource="{Binding HistoryChats}"
+                     SelectedItem="{Binding SelectedHistory, Mode=TwoWay}"
+                     DisplayMemberPath="displayName"/>
+        </Grid>
+    </Grid>
+</Window>

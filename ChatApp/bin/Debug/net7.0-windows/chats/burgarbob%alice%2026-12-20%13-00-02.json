@@ -1,0 +1,23 @@
+[
+  {
+    "nameSelf": "BurgarBob",
+    "nameOther": "Alice",
+    "date": "2026-12-20 13:00:26",
+    "message": "Ett namn till p\u00E5 B t\u00E4nkte jag",
+    "isSender": false
+  },
+  {
+    "nameSelf": "BurgarBob",
+    "nameOther": "Alice",
+    "date": "2026-12-20 13:00:31",
+    "message": "Var det bra s\u00E5?",
+    "isSender": true
+  },
+  {
+    "nameSelf": "BurgarBob",
+    "nameOther": "Alice",
+    "date": "2026-12-20 13:00:40",
+    "message": "Ja ingen burgare beh\u00F6vs",
+    "isSender": false
+  }
+]

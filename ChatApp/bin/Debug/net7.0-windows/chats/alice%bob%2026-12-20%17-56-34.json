@@ -1,0 +1,23 @@
+[
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Bob",
+    "date": "2026-12-20 17:56:50",
+    "message": "D\u00E5 testar vi igen",
+    "isSender": true
+  },
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Bob",
+    "date": "2026-12-20 17:56:54",
+    "message": "Det g\u00F6r vi",
+    "isSender": false
+  },
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Bob",
+    "date": "2026-12-20 17:56:58",
+    "message": "Hejsan hopsan",
+    "isSender": false
+  }
+]

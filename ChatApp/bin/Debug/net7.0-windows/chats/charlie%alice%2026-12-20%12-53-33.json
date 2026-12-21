@@ -1,0 +1,23 @@
+[
+  {
+    "nameSelf": "Charlie",
+    "nameOther": "Alice",
+    "date": "2026-12-20 12:53:39",
+    "message": "Ett tv\u00E5 treee",
+    "isSender": false
+  },
+  {
+    "nameSelf": "Charlie",
+    "nameOther": "Alice",
+    "date": "2026-12-20 12:53:44",
+    "message": "Jajamensan",
+    "isSender": true
+  },
+  {
+    "nameSelf": "Charlie",
+    "nameOther": "Alice",
+    "date": "2026-12-20 12:53:48",
+    "message": "Det tycker jag",
+    "isSender": true
+  }
+]

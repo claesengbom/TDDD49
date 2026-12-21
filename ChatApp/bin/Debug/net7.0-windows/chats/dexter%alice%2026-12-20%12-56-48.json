@@ -1,0 +1,16 @@
+[
+  {
+    "nameSelf": "Dexter",
+    "nameOther": "Alice",
+    "date": "2026-12-20 12:57:02",
+    "message": "Hi there Barbie, Im gonna take you old for a cold one one day",
+    "isSender": true
+  },
+  {
+    "nameSelf": "Dexter",
+    "nameOther": "Alice",
+    "date": "2026-12-20 12:57:12",
+    "message": "Is that a threat or a promise?",
+    "isSender": false
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "nameSelf": "Conda",
+    "nameOther": "Alice",
+    "date": "2026-12-21 09:58:52",
+    "message": "Test",
+    "isSender": false
+  },
+  {
+    "nameSelf": "Conda",
+    "nameOther": "Alice",
+    "date": "2026-12-21 09:58:53",
+    "message": "aaaa",
+    "isSender": true
+  },
+  {
+    "nameSelf": "Conda",
+    "nameOther": "Alice",
+    "date": "2026-12-21 09:58:55",
+    "message": "nnnn",
+    "isSender": true
+  },
+  {
+    "nameSelf": "Conda",
+    "nameOther": "Alice",
+    "date": "2026-12-21 09:58:56",
+    "message": "cccc",
+    "isSender": true
+  },
+  {
+    "nameSelf": "Conda",
+    "nameOther": "Alice",
+    "date": "2026-12-21 09:58:58",
+    "message": "asdasd",
+    "isSender": false
+  }
+]

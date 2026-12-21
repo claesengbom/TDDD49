@@ -1,0 +1,16 @@
+[
+  {
+    "nameSelf": "Knut",
+    "nameOther": "Alice",
+    "date": "2026-12-20 15:25:00",
+    "message": "aSd",
+    "isSender": false
+  },
+  {
+    "nameSelf": "Knut",
+    "nameOther": "Alice",
+    "date": "2026-12-20 15:25:02",
+    "message": "yeee",
+    "isSender": true
+  }
+]

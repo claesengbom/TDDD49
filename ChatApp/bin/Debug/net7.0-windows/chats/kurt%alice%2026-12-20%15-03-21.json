@@ -1,0 +1,16 @@
+[
+  {
+    "nameSelf": "Kurt",
+    "nameOther": "Alice",
+    "date": "2026-12-20 15:03:28",
+    "message": "Abncccc",
+    "isSender": false
+  },
+  {
+    "nameSelf": "Kurt",
+    "nameOther": "Alice",
+    "date": "2026-12-20 15:03:32",
+    "message": "Vad svamlar du om",
+    "isSender": true
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Carl",
+    "date": "2026-12-20 14:32:27",
+    "message": "Caaaaaaarl",
+    "isSender": true
+  },
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Carl",
+    "date": "2026-12-20 14:32:30",
+    "message": "What is it",
+    "isSender": false
+  },
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Carl",
+    "date": "2026-12-20 14:32:38",
+    "message": "You can\u0027t do that caaaaaarl",
+    "isSender": true
+  },
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Carl",
+    "date": "2026-12-20 14:32:46",
+    "message": "It does things to people!",
+    "isSender": true
+  },
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Carl",
+    "date": "2026-12-20 14:32:56",
+    "message": "I\u0027m a Llama, what do you expect me to do about it",
+    "isSender": false
+  }
+]

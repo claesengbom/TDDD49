@@ -1,0 +1,37 @@
+[
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Kalle",
+    "date": "2026-12-20 15:14:03",
+    "message": "Ska du ha lite kaviar?",
+    "isSender": false
+  },
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Kalle",
+    "date": "2026-12-20 15:14:07",
+    "message": "Nej tack",
+    "isSender": true
+  },
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Kalle",
+    "date": "2026-12-20 15:14:15",
+    "message": "",
+    "isSender": true
+  },
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Kalle",
+    "date": "2026-12-20 15:14:17",
+    "message": "",
+    "isSender": false
+  },
+  {
+    "nameSelf": "Alice",
+    "nameOther": "Kalle",
+    "date": "2026-12-20 15:14:32",
+    "message": "Ska du ha lite kaviar? aaa",
+    "isSender": false
+  }
+]
